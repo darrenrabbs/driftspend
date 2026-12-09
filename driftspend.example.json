@@ -1,0 +1,8 @@
+{
+  "sender": "reports@example.com",
+  "recipients": [
+    "you@example.com"
+  ],
+  "topN": 5,
+  "reportHourUtc": 9
+}
